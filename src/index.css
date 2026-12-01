@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Public Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --palapa-navy: #142B50;
+    --palapa-tech-blue: #2776B9;
+    --palapa-cyan: #45DDF5;
+    --palapa-white: #FFFFFF;
+    --palapa-silver: #DCE4EC;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color: #142B50;
+    background-color: #F8FAFC;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes mr-palapa-breathe {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -4px, 0) scale(1.015);
+  }
+}
+
+@keyframes mr-palapa-head-sway {
+  0%, 100% {
+    transform: rotate(-1.2deg);
+  }
+  50% {
+    transform: rotate(1.4deg);
+  }
+}
+
+@keyframes mr-palapa-blink {
+  0%, 92%, 100% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  95%, 97% {
+    transform: scaleY(1);
+    opacity: 0.92;
+  }
+}
+
+@keyframes mr-palapa-glance {
+  0%, 70%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  78%, 88% {
+    transform: translate3d(2px, -0.5px, 0);
+  }
+}
+
+@keyframes mr-palapa-think {
+  0%, 100% {
+    transform: translate3d(0, -2px, 0) rotate(-3deg);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) rotate(3deg);
+  }
+}
+
+@keyframes mr-palapa-greet {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  30% {
+    transform: translate3d(0, -7px, 0) rotate(-4deg);
+  }
+  60% {
+    transform: translate3d(0, -4px, 0) rotate(3deg);
+  }
+}
+
+@keyframes mr-palapa-success {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  40% {
+    transform: translate3d(0, -8px, 0) scale(1.05);
+  }
+}
+
+.animate-mr-palapa-breathe {
+  animation: mr-palapa-breathe 3.8s ease-in-out infinite;
+}
+
+.animate-mr-palapa-sway {
+  animation: mr-palapa-head-sway 5.4s ease-in-out infinite;
+}
+
+.animate-mr-palapa-blink {
+  animation: mr-palapa-blink 4.6s ease-in-out infinite;
+}
+
+.animate-mr-palapa-glance {
+  animation: mr-palapa-glance 6.5s ease-in-out infinite;
+}
+
+.animate-mr-palapa-think {
+  animation: mr-palapa-think 1.6s ease-in-out infinite;
+}
+
+.animate-mr-palapa-greet {
+  animation: mr-palapa-greet 1.4s ease-in-out 2;
+}
+
+.animate-mr-palapa-success {
+  animation: mr-palapa-success 0.9s ease-out 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

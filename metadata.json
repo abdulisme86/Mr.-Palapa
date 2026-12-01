@@ -1,0 +1,6 @@
+{
+  "name": "PALAPA – Industrial Intelligence Platform",
+  "description": "AI-powered Industrial Intelligence Platform by VALNUSA connecting engineering knowledge, technical documents, and structured problem analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
